@@ -6,6 +6,9 @@ allowBuilds:
 minimumReleaseAgeExclude:
   - next@16.3.1
 overrides:
+  "cross-spawn@>=7.0.0 <7.1.1": 7.1.1
+  "semver@>=7.0.0 <7.8.6": 7.8.6
+  "semver@>=6.0.0 <6.3.2": 6.3.2
   "brace-expansion@<1.1.21": 1.1.21
   "brace-expansion@>=4 <5.0.12": 5.0.12
   "esbuild@<0.24.3": 0.25.12
